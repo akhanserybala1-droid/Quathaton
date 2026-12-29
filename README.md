@@ -1,2 +1,2 @@
-# Quathaton
+# Quatathon
 Olimpiada Quathaton
